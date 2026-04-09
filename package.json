@@ -1,0 +1,15 @@
+{
+  "name": "opsdash-1775709555",
+  "version": "1.0.0",
+  "description": "OpsDash-1775709555 full-stack ops dashboard (Express + static UI)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.6"
+  }
+}
